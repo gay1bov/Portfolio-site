@@ -51,6 +51,10 @@ body {
     background: #f4f9fc;
 }
 
+.container {
+    
+}
+
 .home {
     min-height: 100vh;
     display: flex;
@@ -400,8 +404,8 @@ body {
     font-weight: bold;
 
     text-decoration: none;
-    box-shadow: 0 8px 20px
-    transition: 1s;
+    box-shadow: 0 8px 20px;
+    transition: 0.3s;
 }
 
 .back-btn:hover {
@@ -445,5 +449,155 @@ body {
 
     .resume-btn {
         margin-top: 20px;
+    }
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #c9f3f3;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+h1 span {
+    color: orange;
+}
+
+.container {
+    background: #b5eeee;
+    padding: 25px;
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #a5e4f3;
+    height: 150px;
+    border-radius: 15px;
+    box-shadow: 0 8px 12px #999;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 40px;
+}
+
+.card p {
+    font-size: 24px;
+    color: #222;
+    margin-top: 15px;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f8fa;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1 {
+    font-size: 42px;
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.header h1 span {
+    color: #38bdf8;
+}
+
+.header p {
+    font-size: 18px;
+    color: black;
+}
+
+/* Container */
+.education-container {
+    width: 85%;
+    margin: 30px auto;
+}
+
+/* Card */
+.education-card {
+    display: flex;
+    background-color: white;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+.education-card:hover {
+    box-shadow:-6px -7px 30px 2px rgba(0, 0, 0, 0.2) ;
+    transition: all ;
+}
+
+/* Image */
+.education-card img {
+    width: 314px;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Text */
+.education-info {
+    padding: 25px;
+}
+
+.education-info h2 {
+    color: #38bdf8;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.education-info p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.education-info h3 {
+    color: #22c55e;
+    font-size: 24px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    .education-card {
+        flex-direction: column;
+    }
+
+    .education-card img {
+        width: 100%;
+    }
+
+    .education-info h2 {
+        font-size: 22px;
     }
 }
