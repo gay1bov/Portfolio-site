@@ -1,6 +1,7 @@
 :root {
     --main-bg: #E0F7FA ;
     --primary: #3EC6E0 ; 
+    
 }
 
 * {
@@ -406,6 +407,7 @@ body {
     text-decoration: none;
     box-shadow: 0 8px 20px;
     transition: 0.3s;
+    scroll-behavior: smooth;
 }
 
 .back-btn:hover {
@@ -600,4 +602,43 @@ body {
     .education-info h2 {
         font-size: 22px;
     }
+}
+
+/* projects section */
+
+.projects h1 {
+font-size: 2.5rem;
+color: var(--primary);
+}
+
+.projects h1 span {
+    color: orange;
+}
+
+.projects-container {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.row-1 {
+    /* width: 800px; */
+    display: flex;
+    gap: 26px;
+    justify-content: space-between;
+}
+
+.row-1 a img {
+width: 100%;
+}
+
+.row-2 {
+    /* width: 800px; */
+}
+
+.row-2 img {
+   width: 60%;
+   margin: 0 auto; 
+   display: flex;
+   gap: 26px;
 }
